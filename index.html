@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RGCS Blog</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <h1 class="logo">RGCS Blogs</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#" class="active">Blog</a>
+      <a href="#">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h2>Insights & Knowledge Hub</h2>
+    <p>Research, grants and institutional best practices</p>
+  </div>
+</section>
+
+<!-- WRITE BLOG -->
+<section class="write-blog container">
+  <h2>Write a Blog</h2>
+
+  <input type="text" id="blogTitle" placeholder="Enter blog title" />
+  <select id="blogCategory">
+  <option value="">Select category</option>
+  <option value="Research">Research</option>
+  <option value="Grants">Grants</option>
+  <option value="Audit">Audit</option>
+
+  <!-- ADD THIS -->
+  <option value="Other">Other</option>
+
+  <input
+  type="text"
+  id="customCategory"
+  placeholder="Enter your topic name"
+  style="display:none;">
+  
+</select>
+  <textarea id="blogContent" placeholder="Write blog content..."></textarea>
+  <button id="publishBtn">Publish Blog</button>
+</section>
+
+<!-- BLOG LIST -->
+<section class="blogs container" id="blogList">
+
+  <article class="blog-card research">
+    <span class="tag">Research</span>
+    <h3>The Importance of Research Ethics</h3>
+
+    <p class="blog-text">
+      Research ethics ensure integrity, credibility, and trust in academic studies.
+      <span class="more-text">
+        Ethical research promotes honesty, respect for participants, and responsible
+        handling of data which strengthens research impact.
+      </span>
+    </p>
+
+    <button class="read-more-btn">Read More</button>
+  </article>
+
+  <article class="blog-card research">
+    <span class="tag">Research</span>
+    <h3>How to Write a Strong Research Proposal</h3>
+
+    <p class="blog-text">
+      A strong proposal clearly explains the research problem and objectives.
+      <span class="more-text">
+        Proper structure, clarity, and feasibility improve approval chances.
+      </span>
+    </p>
+
+    <button class="read-more-btn">Read More</button>
+  </article>
+
+  <article class="blog-card grants">
+    <span class="tag">Grants</span>
+    <h3>Common Mistakes in Grant Applications</h3>
+
+    <p class="blog-text">
+      Many grant applications fail due to unclear objectives or missing documents.
+      <span class="more-text">
+        Reviewing guidelines carefully helps avoid rejection.
+      </span>
+    </p>
+
+    <button class="read-more-btn">Read More</button>
+  </article>
+
+</section>
+
+<footer class="footer">
+  <p>© 2026 RGCS. All Rights Reserved.</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
